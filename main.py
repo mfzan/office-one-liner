@@ -8,11 +8,15 @@ input files, takes no arguments, and makes no network calls.
 
 import os
 
-JOKE = (
-    "The office plant is the only one here with a real growth plan \u2014 "
+SETUP = "The office plant is the only one here with a real growth plan"
+TWIST = (
     "it got a bigger pot, a window seat, and HR still hasn't noticed "
     "it's not on payroll."
 )
+
+# The line is built from its two beats: the setup names the plant's
+# promotion, the twist lands the payroll punchline.
+JOKE = SETUP + " \u2014 " + TWIST
 
 # The gate: /output/entry.txt must hold UTF-8 text of 1 to 280
 # characters, not only whitespace, on a single line.
